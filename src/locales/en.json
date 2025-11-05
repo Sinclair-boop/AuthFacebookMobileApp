@@ -1,0 +1,28 @@
+{
+"auth": {
+    "welcomeTitle": "PORTAIL CREDIX",
+    "welcomeMessage": "Connect to your account to access different services.",
+    "chooseMethod": "Choose your connection method",
+    "continueWithWhatsApp": "Continue with WhatsApp",
+    "useWhatsAppAccount": "Use your WhatsApp account",
+    "continueWithLinkedIn": "Continue with LinkedIn",
+    "useLinkedInAccount": "Use your LinkedIn account",
+    "continueWithFacebook": "Continue with Facebook",
+    "useFacebookAccount": "Use your Facebook account",
+    "noAccount": "I don't have an account"
+},
+"service":{
+    "description":"Explore and Connect to Our Ecosystem of Service"
+},
+"error":{
+    "loadingServices":"Error loading services. Please try again later.",
+    "comingSoonDesc":"Coming Soon! This feature is not yet available.",
+    "comingSoonTitle":"Coming Soon!"
+},
+"momokash":{
+    "mapAccount": "Link Another Account",
+    "chooseAccount": "Select one of your linked account to continue"
+}
+
+ 
+}
