@@ -175,3 +175,24 @@ const styles = StyleSheet.create({
 });
 
 export default LoginScreen;
+
+
+
+
+
+
+// import { useThemeColors } from "@/hooks/useThemeColors";
+// import { SafeAreaView } from "react-native-safe-area-context";
+// import Facebook from '../src/components/auth/Facebook';
+
+// export default function Index() {
+//   console.log('====> enter to handleLoginButtonPressed 1');
+
+//   return (
+//     <SafeAreaView style={{ flex: 1 }}>
+//     {/* <View style = {[styles.header]}>
+//     </View> */}
+//     <Facebook/>
+//     </SafeAreaView>
+//   );
+// }
